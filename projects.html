@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Oscar Sims</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Oscar Sims<span>.</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="brand.html">Personal Brand</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <h1>Projects</h1>
+        <p class="lead">Hands-on work - completed, in progress, and planned.</p>
+      </div>
+    </section>
+
+    <!-- FEATURED: HOMELAB -->
+    <section class="section">
+      <div class="wrap">
+        <article class="card card-featured">
+          <div class="card-head">
+            <span class="badge badge-progress">Planned</span>
+            <h2>Homelab Server</h2>
+          </div>
+          <p class="meta">Personal Project &middot; Target Start: 2027</p>
+
+          <p>
+            A dedicated home server that serves as a sandbox for everything I'm learning
+            in my major. The goal isn't just to get services running, it's to build them
+            the way a real environment would be built: segmented, monitored, documented,
+            and backed up.
+          </p>
+
+          <h3>Objectives</h3>
+          <ul class="check-list">
+            <li>Install and configure a Type-1 hypervisor (Proxmox VE) as the base platform</li>
+            <li>Deploy virtual machines for Active Directory, a Linux web server, and a monitoring host</li>
+            <li>Segment the network into VLANs (management, servers, clients, guest) using a pfSense firewall</li>
+            <li>Set up centralized logging and uptime monitoring</li>
+            <li>Implement an automated, tested backup and recovery routine</li>
+            <li>Document the entire build with network diagrams and configuration notes</li>
+          </ul>
+
+          <h3>Planned Technology Stack</h3>
+          <ul class="tags">
+            <li>Proxmox VE</li>
+            <li>pfSense</li>
+            <li>Windows Server</li>
+            <li>Ubuntu Server</li>
+            <li>Docker</li>
+            <li>Active Directory</li>
+            <li>VLANs</li>
+            <li>NAS Backup</li>
+          </ul>
+
+          <h3>What I Expect to Learn</h3>
+          <p>
+            Virtualization and resource allocation, firewall rule design, network
+            segmentation trade-offs, and the operational discipline of maintaining
+            documentation for a system that changes over time.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- OTHER PROJECTS -->
+    <section class="section">
+      <div class="wrap">
+        <h2 class="section-title">Additional Projects</h2>
+        <p class="section-sub">Coursework and personal builds that support the same skills.</p>
+
+        <div class="grid grid-2">
+          <article class="card">
+            <span class="badge badge-progress">In Progress</span>
+            <h3>Small Office Network Design</h3>
+            <p class="meta">personal Project</p>
+            <p>
+              Designed a segmented network for a small business scenario, including
+              subnetting plan, VLAN assignments, DHCP scopes, and a documented topology
+              diagram.
+            </p>
+            <ul class="tags">
+              <li>Subnetting</li>
+              <li>VLANs</li>
+              <li>Documentation</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="badge">Completed</span>
+            <h3>Windows Server Lab</h3>
+            <p class="meta">Course Project &middot; Enterprise System Admin</p>
+            <p>
+              Deployed a Windows Server virtual machine with Active Directory Domain
+              Services, created organizational units and user accounts, and applied
+              Group Policy settings to a test client.
+            </p>
+            <ul class="tags">
+              <li>Active Directory</li>
+              <li>Group Policy</li>
+              <li>VirtualBox</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="badge">Completed</span>
+            <h3>This ePortfolio</h3>
+            <p class="meta">Course Project</p>
+            <p>
+              A hand-coded, responsive multi-page site built with semantic HTML and a
+              single external stylesheet with no page builders or frameworks.
+            </p>
+            <ul class="tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Responsive Design</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="badge badge-progress">Planned</span>
+            <h3>Network Monitoring Dashboard</h3>
+            <p class="meta">Personal Project &middot; Target: [Month Year]</p>
+            <p>
+              Deploy a self-hosted monitoring stack in the homelab to track uptime,
+              resource usage, and service health across all lab machines.
+            </p>
+            <ul class="tags">
+              <li>Linux</li>
+              <li>Docker</li>
+              <li>Monitoring</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Oscar Sims. Built with HTML &amp; CSS. &nbsp;|&nbsp;
+        <a href="contact.html">Get in touch</a></p>
+    </div>
+  </footer>
+</body>
+</html>
